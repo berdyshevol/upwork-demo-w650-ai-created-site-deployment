@@ -1,5 +1,0 @@
-{
-  "total": 10,
-  "passing": 10,
-  "spec_files": ["tests/acceptance.spec.ts"]
-}
